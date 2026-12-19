@@ -1,0 +1,155 @@
+{
+  "collection": "Projects",
+  "fields": [
+    {
+      "name": "Project / Client Name",
+      "type": "string"
+    },
+    {
+      "name": "Main scope of work",
+      "type": "string"
+    },
+    {
+      "name": "Thumbnail Image",
+      "type": "image"
+    },
+    {
+      "name": "Images",
+      "type": "multiCollectionReference"
+    },
+    {
+      "name": "",
+      "type": "divider"
+    },
+    {
+      "name": "Header",
+      "type": "string"
+    },
+    {
+      "name": "Description",
+      "type": "formattedText"
+    },
+    {
+      "name": "Year",
+      "type": "string"
+    },
+    {
+      "name": "Scope of work",
+      "type": "string"
+    },
+    {
+      "name": "Link to Live Website",
+      "type": "link"
+    },
+    {
+      "name": "",
+      "type": "divider"
+    },
+    {
+      "name": "Testimonial",
+      "type": "formattedText"
+    },
+    {
+      "name": "Avatar",
+      "type": "image"
+    },
+    {
+      "name": "Name",
+      "type": "string"
+    },
+    {
+      "name": "Role",
+      "type": "string"
+    },
+    {
+      "name": "",
+      "type": "divider"
+    },
+    {
+      "name": "Link",
+      "type": "link"
+    }
+  ],
+  "items": [
+    {
+      "slug": "essentia",
+      "Project / Client Name": "Seekhindi",
+      "Main scope of work": "Consulting Site",
+      "Thumbnail Image": {
+        "src": "https://framerusercontent.com/images/kjWvLAvupiXkNnhGgF5d9WuJk.png",
+        "alt": ""
+      },
+      "Images": [],
+      "Header": "Building a better brand",
+      "Description": "<p dir=\"auto\"><strong>SeekHindi</strong> is a simple, practical, and engaging platform designed to help learners from around the world learn Hindi step by step. Whether you're a complete beginner, learning Hindi for travel, conversation, work, or personal interest, SeekHindi makes learning easy and enjoyable.</p><p dir=\"auto\">conversations, pronunciation, and useful phrases through structured lessons and practical examples.</p><p dir=\"auto\"><br class=\"trailing-break\"></p>",
+      "Year": "2026",
+      "Scope of work": "Branding, Web Design, development ",
+      "Link to Live Website": null,
+      "Testimonial": "<p>\"Joseph's attention to detail <strong>made our product stand out in a crowded market.</strong>\"</p>",
+      "Avatar": null,
+      "Name": "Jake Mallard",
+      "Role": "Marketing at Kora",
+      "Link": null
+    },
+    {
+      "slug": "quantum",
+      "Project / Client Name": "quantum galaxy",
+      "Main scope of work": "showing online presence",
+      "Thumbnail Image": {
+        "src": "https://framerusercontent.com/images/AOHYJf5WgQ4OrIgp2FV90nLZ30.png",
+        "alt": ""
+      },
+      "Images": [],
+      "Header": "Education website",
+      "Description": "<h3 dir=\"auto\">Quantum Galaxy – Educational Website</h3><p dir=\"auto\">Quantum Galaxy is a modern, responsive educational website designed and developed for a tuition and coaching institute based in Salbari, Siliguri.</p><p dir=\"auto\">The website serves as a digital platform for students and parents to explore academic programs, coaching services, spoken English courses, competitive exam preparation, NIOS education, and student hostel facilities.</p><p dir=\"auto\">The project focuses on creating a user-friendly experience with clean layouts, intuitive navigation, informative course sections, admission enquiry options, testimonials, FAQs, and location information.</p><p dir=\"auto\"><strong>Key Features:</strong></p><ul dir=\"auto\"><li data-preset-tag=\"p\"><p>Modern and responsive website design</p></li><li data-preset-tag=\"p\"><p>Academic courses and coaching information</p></li><li data-preset-tag=\"p\"><p>Student hostel facilities section</p></li><li data-preset-tag=\"p\"><p>Admission enquiry and contact options</p></li><li data-preset-tag=\"p\"><p>Google reviews and testimonials</p></li><li data-preset-tag=\"p\"><p>Location and institute information</p></li><li data-preset-tag=\"p\"><p>SEO-friendly content structure</p></li><li data-preset-tag=\"p\"><p>Mobile-friendly user experience</p></li></ul><p dir=\"auto\"><strong>Designed &amp; Developed by:</strong> Ratan Barman (Quantum Ray)</p><p dir=\"auto\"><strong>Live Website:</strong> <a href=\"https://quantumgalaxy.in/\">https://quantumgalaxy.in/</a></p>",
+      "Year": "2026",
+      "Scope of work": "Brand Design, Web Design, Visual Design, Development",
+      "Link to Live Website": "https://quantumgalaxy.in",
+      "Testimonial": "<p>\"Joseph's redesign of our e-commerce site <strong>led to a 40% increase in sales</strong>. Outstanding!\"</p>",
+      "Avatar": null,
+      "Name": "Rakesh",
+      "Role": "co founder",
+      "Link": null
+    },
+    {
+      "slug": "quntumspace",
+      "Project / Client Name": "workspace",
+      "Main scope of work": "own personal environment",
+      "Thumbnail Image": {
+        "src": "https://framerusercontent.com/images/lEPf1QnE01aCpzxD3AQO6awWpo.png",
+        "alt": ""
+      },
+      "Images": [],
+      "Header": "Designing a Better Way to Work",
+      "Description": "<p dir=\"auto\">Quantum Workspace – Interactive Productivity Dashboard</p><p dir=\"auto\">Quantum Workspace is a modern, immersive web-based productivity and relaxation platform designed to enhance focus, creativity, and productivity.</p><p dir=\"auto\">The platform brings together useful interactive tools and ambient experiences in a single workspace, allowing users to create their own digital environment for studying, working, or relaxing.</p><p dir=\"auto\">Featuring an integrated Lo-Fi music player, productivity timer, interactive chess game, Typeflow experience, and playful desktop elements, Quantum Workspace combines functionality with an aesthetically pleasing interface.</p><p dir=\"auto\"><strong>Key Features:</strong></p><ul dir=\"auto\"><li data-preset-tag=\"p\"><p>Interactive productivity dashboard</p></li><li data-preset-tag=\"p\"><p>Integrated Lo-Fi music player</p></li><li data-preset-tag=\"p\"><p>Focus and study timer</p></li><li data-preset-tag=\"p\"><p>Interactive chess experience</p></li><li data-preset-tag=\"p\"><p>Typeflow typing experience</p></li><li data-preset-tag=\"p\"><p>Interactive desktop-style elements</p></li><li data-preset-tag=\"p\"><p>Minimal and immersive user interface</p></li><li data-preset-tag=\"p\"><p>Full-screen workspace experience</p></li><li data-preset-tag=\"p\"><p>Relaxing digital environment for focused work</p></li></ul><p dir=\"auto\"><strong>Designed &amp; Developed by:</strong> Ratan Barman (Quantum Ray)</p><p dir=\"auto\"><strong>Live Website:</strong> <a href=\"https://quantumspace.lofinest.workers.dev/\">https://quantumspace.lofinest.workers.dev/</a>e.</p>",
+      "Year": "2025",
+      "Scope of work": "Web App Development, Visual Design, 3D Graphics, UI Consultation",
+      "Link to Live Website": "https://quantumspace.lofinest.workers.dev/",
+      "Testimonial": "<p>\"Joseph's work streamlined our user experience, <strong>resulting in glowing customer feedback.</strong>\"</p>",
+      "Avatar": null,
+      "Name": "",
+      "Role": "",
+      "Link": null
+    },
+    {
+      "slug": "axiom",
+      "Project / Client Name": "CIZZ",
+      "Main scope of work": "Ecommerce Site",
+      "Thumbnail Image": {
+        "src": "https://framerusercontent.com/images/echRz4fVrT1riYk48dql3fd0bUs.png",
+        "alt": ""
+      },
+      "Images": [],
+      "Header": "Crafting a Revolutionary E-Commerce Presence for Architectural Menswear",
+      "Description": "<p>Axiom approached me to create a distinctive e-commerce experience that would set them apart in the crowded streetwear market. They needed a platform that would showcase their architectural-inspired menswear while providing a seamless shopping experience that reflected their brand philosophy of \"structured minimalism.\"</p>",
+      "Year": "2025",
+      "Scope of work": "Shopify/Development, Branding, Web Design, Photography",
+      "Link to Live Website": "https://bold-wood-5623.lofinest.workers.dev/",
+      "Testimonial": "<p>\"Our website <strong>conversion rate improved significantly</strong> thanks to Joseph's expertise.\"</p>",
+      "Avatar": null,
+      "Name": "Ben Harper",
+      "Role": "CTO of Axiom",
+      "Link": null
+    }
+  ]
+}

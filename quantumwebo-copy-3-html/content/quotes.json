@@ -1,0 +1,180 @@
+{
+  "collection": "Quotes",
+  "fields": [
+    {
+      "name": "Quote Number",
+      "type": "string"
+    },
+    {
+      "name": "To",
+      "type": "string"
+    },
+    {
+      "name": "From",
+      "type": "string"
+    },
+    {
+      "name": "Date Issued",
+      "type": "date"
+    },
+    {
+      "name": "Quote Valid Until?",
+      "type": "date"
+    },
+    {
+      "name": "Type of work",
+      "type": "string"
+    },
+    {
+      "name": "",
+      "type": "divider"
+    },
+    {
+      "name": "About the project",
+      "type": "formattedText"
+    },
+    {
+      "name": "Terms & conditions",
+      "type": "string"
+    },
+    {
+      "name": "",
+      "type": "divider"
+    },
+    {
+      "name": "Line Item 1",
+      "type": "string"
+    },
+    {
+      "name": "Line item price 1",
+      "type": "number"
+    },
+    {
+      "name": "",
+      "type": "divider"
+    },
+    {
+      "name": "Line Item 2",
+      "type": "string"
+    },
+    {
+      "name": "Line item price 2",
+      "type": "number"
+    },
+    {
+      "name": "",
+      "type": "divider"
+    },
+    {
+      "name": "Line Item 3",
+      "type": "string"
+    },
+    {
+      "name": "Line item price 3",
+      "type": "number"
+    },
+    {
+      "name": "",
+      "type": "divider"
+    },
+    {
+      "name": "Line Item 4",
+      "type": "string"
+    },
+    {
+      "name": "Line item price 4",
+      "type": "number"
+    },
+    {
+      "name": "",
+      "type": "divider"
+    },
+    {
+      "name": "Line Item 5",
+      "type": "string"
+    },
+    {
+      "name": "Line item price 5",
+      "type": "number"
+    },
+    {
+      "name": "",
+      "type": "divider"
+    },
+    {
+      "name": "Line Item 6",
+      "type": "string"
+    },
+    {
+      "name": "Line item price 6",
+      "type": "number"
+    },
+    {
+      "name": "",
+      "type": "divider"
+    },
+    {
+      "name": "Line Item 7",
+      "type": "string"
+    },
+    {
+      "name": "Line item price 7",
+      "type": "number"
+    },
+    {
+      "name": "",
+      "type": "divider"
+    },
+    {
+      "name": "Line Item 8",
+      "type": "string"
+    },
+    {
+      "name": "Line item price 8",
+      "type": "number"
+    },
+    {
+      "name": "",
+      "type": "divider"
+    },
+    {
+      "name": "Currency Code",
+      "type": "string"
+    },
+    {
+      "name": "Vat %",
+      "type": "number"
+    }
+  ],
+  "items": [
+    {
+      "slug": "tb-0001",
+      "Quote Number": "#TB-0001",
+      "To": "\n",
+      "From": "Joseph Alexander",
+      "Date Issued": "2024-10-07T00:00:00.000Z",
+      "Quote Valid Until?": "2024-10-31T00:00:00.000Z",
+      "Type of work": "Brand Development",
+      "About the project": "<p dir=\"auto\">For Quantumwebstudioo, we're embarking on a comprehensive brand development and digital transformation journey. Our team will craft a cohesive visual identity that embodies Nexus's premium yet accessible ethos in the men's grooming space. This includes designing a versatile logo system, developing a distinctive color palette, and creating a custom typography set that will be applied across all brand touchpoints.</p><p dir=\"auto\">Throughout the project, we'll provide regular consultations, revisions based on feedback, and prepare presentation decks for stakeholder meetings. Our team will be available for ongoing support and training to ensure a smooth handover of all deliverables.</p>",
+      "Terms & conditions": "A 50% deposit is required to begin work, with the balance due upon completion. Two rounds of revisions are included; additional revisions incur our standard hourly rate. Project timeline may vary based on client feedback and approvals. The client agrees to provide necessary content and feedback promptly. Upon full payment, the client owns final deliverables, while we retain portfolio rights. Both parties will maintain confidentiality. If cancelled, the client pays for work completed. Our liability is limited to the project's total cost. Scope changes may affect cost and timeline. Any disputes will be resolved through arbitration under local laws. The client's approval of this quote indicates acceptance of these terms and conditions.",
+      "Line Item 1": "Brand Strategy & Positioning",
+      "Line item price 1": 2400.93,
+      "Line Item 2": "Visual Identity Development",
+      "Line item price 2": 2850.55,
+      "Line Item 3": "Logo System & Typography",
+      "Line item price 3": 3200.43,
+      "Line Item 4": "Packaging Design & 3D Modeling",
+      "Line item price 4": 1900,
+      "Line Item 5": "E-Commerce Website Design",
+      "Line item price 5": 1700,
+      "Line Item 6": "Stakeholder Presentation Deck",
+      "Line item price 6": 0,
+      "Line Item 7": "",
+      "Line item price 7": 0,
+      "Line Item 8": "",
+      "Line item price 8": 0,
+      "Currency Code": "USD ",
+      "Vat %": 21
+    }
+  ]
+}

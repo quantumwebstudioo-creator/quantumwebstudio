@@ -1,0 +1,110 @@
+page,layer,kind,detail
+Home,Call Button,component variants,2 other variants of Call Button aren't exported; only the primary variant is
+Home,Happy Clients,component variants,1 other variant of Happy Clients isn't exported; only the primary variant is
+Home,Section - Images marquee,component variants,5 other variants of Section - Images marquee aren't exported; only the primary variant is
+Home,Project Card,component variants,4 other variants of Project Card aren't exported; only the primary variant is
+Home,Avatar Testimonial,component variants,4 other variants of Avatar Testimonial aren't exported; only the primary variant is
+Home,FAQ Item,component variants,1 other variant of FAQ Item isn't exported; only the primary variant is
+Home,Primary Button,component variants,2 other variants of Primary Button aren't exported; only the primary variant is
+Home,w_D8NcUQP,unsupported layer,Unknown layers aren't exported
+Home,Primary Link,component variants,1 other variant of Primary Link isn't exported; only the primary variant is
+Home,Article Card,component variants,3 other variants of Article Card aren't exported; only the primary variant is
+Home,Bottom Contact Nav,component variants,2 other variants of Bottom Contact Nav aren't exported; only the primary variant is
+Home,c2VvwuEgew_D8NcUQP,unsupported layer,Unknown layers aren't exported
+Home,oIMIRmEsGw_D8NcUQP,unsupported layer,Unknown layers aren't exported
+Home,C3r9hMJuqw_D8NcUQP,unsupported layer,Unknown layers aren't exported
+Component: Availability,Pulse,component instance,Uses Pulse as designed; this instance's own property values and variant aren't applied
+Component: Call Button,Profile Picture,component instance,Uses ProfilePicture as designed; this instance's own property values and variant aren't applied
+Component: Call Button,Plus Icon,component instance,Uses PlusIcon as designed; this instance's own property values and variant aren't applied
+Component: Happy Clients,Client Avatar,component instance,Uses ClientAvatar as designed; this instance's own property values and variant aren't applied
+Component: Happy Clients,Client Avatar,component instance,Uses ClientAvatar as designed; this instance's own property values and variant aren't applied
+Component: Happy Clients,Client Avatar,component instance,Uses ClientAvatar as designed; this instance's own property values and variant aren't applied
+Component: Happy Clients,Client Avatar,component instance,Uses ClientAvatar as designed; this instance's own property values and variant aren't applied
+Component: Happy Clients,Client Avatar,component instance,Uses ClientAvatar as designed; this instance's own property values and variant aren't applied
+Component: Happy Clients,Star,code component,"Placeholder for ""Phosphor"" (https://framerusercontent.com/modules/tYScH7LTqUtz5KUaUAYP/p8dptk4UIND8hbFWz9V7/Phosphor.js#Icon); rebuild it in code"
+Component: Happy Clients,Star,code component,"Placeholder for ""Phosphor"" (https://framerusercontent.com/modules/tYScH7LTqUtz5KUaUAYP/p8dptk4UIND8hbFWz9V7/Phosphor.js#Icon); rebuild it in code"
+Component: Happy Clients,Star,code component,"Placeholder for ""Phosphor"" (https://framerusercontent.com/modules/tYScH7LTqUtz5KUaUAYP/p8dptk4UIND8hbFWz9V7/Phosphor.js#Icon); rebuild it in code"
+Component: Happy Clients,Star,code component,"Placeholder for ""Phosphor"" (https://framerusercontent.com/modules/tYScH7LTqUtz5KUaUAYP/p8dptk4UIND8hbFWz9V7/Phosphor.js#Icon); rebuild it in code"
+Component: Happy Clients,Star,code component,"Placeholder for ""Phosphor"" (https://framerusercontent.com/modules/tYScH7LTqUtz5KUaUAYP/p8dptk4UIND8hbFWz9V7/Phosphor.js#Icon); rebuild it in code"
+Component: Section - Images marquee,Slideshow,code component,"Placeholder for ""Slideshow"" (https://framerusercontent.com/modules/zvkTOpMSuRzRhLzZZIwG/k4brqe4qK7JYm6JdutDJ/SlideShow.js); rebuild it in code"
+Component: Project Card,Component,code component,"Placeholder for ""Users"" (https://framerusercontent.com/modules/fi3z9o3OmV4X0SDMVfya/MKYW5BF5Y2Gb3BrrSjzP/EYGvdN6UD.js); rebuild it in code"
+Component: Project Card,Arrow Icon,component instance,Uses ArrowIcon as designed; this instance's own property values and variant aren't applied
+Component: Arrow Icon,Component,code component,"Placeholder for ""Arrow Up Right"" (https://framerusercontent.com/modules/f8Q5x3tcvy2sgigvrEse/WjPolkbUODUXgM3l5QnQ/X5rbDZv9v.js); rebuild it in code"
+Component: Arrow Icon,Component,code component,"Placeholder for ""Arrow Up Right"" (https://framerusercontent.com/modules/f8Q5x3tcvy2sgigvrEse/WjPolkbUODUXgM3l5QnQ/X5rbDZv9v.js); rebuild it in code"
+Component: Avatar Testimonial,Ratings,component instance,Uses Stars as designed; this instance's own property values and variant aren't applied
+Component: Avatar Testimonial,Testimonial Author,code component,"Placeholder for ""Testimonial Author"" (https://framerusercontent.com/modules/7ciDzY6VE7mMLQlkt2Lq/jmdfoUbi97OCh1ct1XNA/S4WYK922K.js); rebuild it in code"
+Component: Avatar Testimonial,Testimonial Author,code component,"Placeholder for ""Testimonial Author"" (https://framerusercontent.com/modules/7ciDzY6VE7mMLQlkt2Lq/jmdfoUbi97OCh1ct1XNA/S4WYK922K.js); rebuild it in code"
+Component: Avatar Testimonial,Testimonial Author,code component,"Placeholder for ""Testimonial Author"" (https://framerusercontent.com/modules/7ciDzY6VE7mMLQlkt2Lq/jmdfoUbi97OCh1ct1XNA/S4WYK922K.js); rebuild it in code"
+Component: Avatar Testimonial,Testimonial Author,code component,"Placeholder for ""Testimonial Author"" (https://framerusercontent.com/modules/7ciDzY6VE7mMLQlkt2Lq/jmdfoUbi97OCh1ct1XNA/S4WYK922K.js); rebuild it in code"
+Component: Avatar Testimonial,Testimonial Author,code component,"Placeholder for ""Testimonial Author"" (https://framerusercontent.com/modules/7ciDzY6VE7mMLQlkt2Lq/jmdfoUbi97OCh1ct1XNA/S4WYK922K.js); rebuild it in code"
+Component: FAQ Item,Plus Icon,component instance,Uses PlusIcon as designed; this instance's own property values and variant aren't applied
+Component: Primary Button,Icon,code component,"Placeholder for ""Shapes"" (https://framerusercontent.com/modules/SUBEdtCFaOJwrjN2Inhk/bznEUerLEqVVXGfsDOYE/pKERsxd4H.js); rebuild it in code"
+Component: Primary Link,Arrow Icon,component instance,Uses ArrowIcon as designed; this instance's own property values and variant aren't applied
+Component: Bottom Contact Nav,Envelope,code component,"Placeholder for ""Phosphor"" (https://framerusercontent.com/modules/tYScH7LTqUtz5KUaUAYP/p8dptk4UIND8hbFWz9V7/Phosphor.js#Icon); rebuild it in code"
+Component: Bottom Contact Nav,Calendar,code component,"Placeholder for ""Phosphor"" (https://framerusercontent.com/modules/tYScH7LTqUtz5KUaUAYP/p8dptk4UIND8hbFWz9V7/Phosphor.js#Icon); rebuild it in code"
+Component: Your Details,Profile Picture,component instance,Uses ProfilePicture as designed; this instance's own property values and variant aren't applied
+Home,PreLoaderConnector,code component,"Placeholder for ""PreLoaderConnector"" (https://framerusercontent.com/modules/tYU67HpfpEUILhyDp5lv/JEdfqk3I4eH3YUGTK7SJ/PreLoaderConnector.js#PreLoaderConnector); rebuild it in code"
+Home,Lenis Smooth Scroll,code component,"Placeholder for ""Lenis"" (https://framerusercontent.com/modules/bSeEZJm22jsjERCOGQvq/RMCDKo9dB6hm9bZaSn16/Lenis.js); rebuild it in code"
+Home,Availability,component instance,Uses Availability as designed; this instance's own property values and variant aren't applied
+Home,PhysicsStickerWall,code component,"Placeholder for ""PhysicsStickerWall"" (https://framer.com/m/PhysicsStickerWall-Ilms5B.js@huFMplOh40voxya55Xgm); rebuild it in code"
+Home,Book a call,component instance,Uses CallButton as designed; this instance's own property values and variant aren't applied
+Home,Happy Clients,component instance,Uses HappyClients as designed; this instance's own property values and variant aren't applied
+Home,Client Logo Ticker,component instance,Uses ClientLogoTicker as designed; this instance's own property values and variant aren't applied
+Home,Section - Images marquee,component instance,Uses SectionImagesMarquee as designed; this instance's own property values and variant aren't applied
+Home,Project Card,component instance,Uses ProjectCard as designed; this instance's own property values and variant aren't applied
+Home,Project Card,component instance,Uses ProjectCard as designed; this instance's own property values and variant aren't applied
+Home,Project Card,component instance,Uses ProjectCard as designed; this instance's own property values and variant aren't applied
+Home,Project Card,component instance,Uses ProjectCard as designed; this instance's own property values and variant aren't applied
+Home,View all projects,code component,"Placeholder for ""Primary Link"" (https://framerusercontent.com/modules/gwdzBYq4NaYTfFFnYY5y/UwOrBBggxSrwkG2NIdsZ/WdNkl0JPc.js); rebuild it in code"
+Home,Pulse,component instance,Uses Pulse as designed; this instance's own property values and variant aren't applied
+Home,View all projects,link,"Link ""/projects"" doesn't point at a page in this export; check it"
+Home,Avatar Testimonial,component instance,Uses AvatarTestimonial as designed; this instance's own property values and variant aren't applied
+Home,Pill,component instance,Uses Pill as designed; this instance's own property values and variant aren't applied
+Home,Service - Folder,code component,"Placeholder for ""Service - Folder"" (https://framerusercontent.com/modules/Y1e1XZf6f0xBRMMGcbuw/nKLgQRAvSnHWCmHBnus5/YsyItITul.js); rebuild it in code"
+Home,Service - Folder,code component,"Placeholder for ""Service - Folder"" (https://framerusercontent.com/modules/Y1e1XZf6f0xBRMMGcbuw/nKLgQRAvSnHWCmHBnus5/YsyItITul.js); rebuild it in code"
+Home,Service - Folder,code component,"Placeholder for ""Service - Folder"" (https://framerusercontent.com/modules/Y1e1XZf6f0xBRMMGcbuw/nKLgQRAvSnHWCmHBnus5/YsyItITul.js); rebuild it in code"
+Home,Service - Folder,code component,"Placeholder for ""Service - Folder"" (https://framerusercontent.com/modules/Y1e1XZf6f0xBRMMGcbuw/nKLgQRAvSnHWCmHBnus5/YsyItITul.js); rebuild it in code"
+Home,Service - Folder,code component,"Placeholder for ""Service - Folder"" (https://framerusercontent.com/modules/Y1e1XZf6f0xBRMMGcbuw/nKLgQRAvSnHWCmHBnus5/YsyItITul.js); rebuild it in code"
+Home,Service - Folder,code component,"Placeholder for ""Service - Folder"" (https://framerusercontent.com/modules/Y1e1XZf6f0xBRMMGcbuw/nKLgQRAvSnHWCmHBnus5/YsyItITul.js); rebuild it in code"
+Home,Overview Card,code component,"Placeholder for ""Overview Card"" (https://framerusercontent.com/modules/KUXubYlNKY6OPglm3Phx/4EBqF0eg5UZvBVj8BwLd/IhH734by8.js); rebuild it in code"
+Home,Overview Card,code component,"Placeholder for ""Overview Card"" (https://framerusercontent.com/modules/KUXubYlNKY6OPglm3Phx/4EBqF0eg5UZvBVj8BwLd/IhH734by8.js); rebuild it in code"
+Home,3D Magazine,code component,"Placeholder for ""3D Magazine"" (https://framerusercontent.com/modules/0YbyeRBnYHgqzSI4shTp/0T7JS6GmO5Ie67Z04tPC/ThreeD_magazine_framer.js); rebuild it in code"
+Home,Pill,component instance,Uses Pill as designed; this instance's own property values and variant aren't applied
+Home,Process - Cards,code component,"Placeholder for ""Process - Cards"" (https://framerusercontent.com/modules/IrnAPzeM3Fp5uSlI6GRE/JxL61f7BdNYR246Paj4N/OUUtV9fjI.js); rebuild it in code"
+Home,Process - Cards,code component,"Placeholder for ""Process - Cards"" (https://framerusercontent.com/modules/IrnAPzeM3Fp5uSlI6GRE/JxL61f7BdNYR246Paj4N/OUUtV9fjI.js); rebuild it in code"
+Home,Process - Cards,code component,"Placeholder for ""Process - Cards"" (https://framerusercontent.com/modules/IrnAPzeM3Fp5uSlI6GRE/JxL61f7BdNYR246Paj4N/OUUtV9fjI.js); rebuild it in code"
+Home,Client Logo Ticker,component instance,Uses ClientLogoTicker as designed; this instance's own property values and variant aren't applied
+Home,Happy Clients,component instance,Uses HappyClients as designed; this instance's own property values and variant aren't applied
+Home,Testimonial card,code component,"Placeholder for ""Testimonial card"" (https://framerusercontent.com/modules/Ep3jJM3DN0VjmBinBVpQ/sFAIQ3pPqtK5ctMapbRZ/m4DIpgMCv.js); rebuild it in code"
+Home,Testimonial card,code component,"Placeholder for ""Testimonial card"" (https://framerusercontent.com/modules/Ep3jJM3DN0VjmBinBVpQ/sFAIQ3pPqtK5ctMapbRZ/m4DIpgMCv.js); rebuild it in code"
+Home,Testimonial card,code component,"Placeholder for ""Testimonial card"" (https://framerusercontent.com/modules/Ep3jJM3DN0VjmBinBVpQ/sFAIQ3pPqtK5ctMapbRZ/m4DIpgMCv.js); rebuild it in code"
+Home,Testimonial card,code component,"Placeholder for ""Testimonial card"" (https://framerusercontent.com/modules/Ep3jJM3DN0VjmBinBVpQ/sFAIQ3pPqtK5ctMapbRZ/m4DIpgMCv.js); rebuild it in code"
+Home,Testimonial card,code component,"Placeholder for ""Testimonial card"" (https://framerusercontent.com/modules/Ep3jJM3DN0VjmBinBVpQ/sFAIQ3pPqtK5ctMapbRZ/m4DIpgMCv.js); rebuild it in code"
+Home,Testimonial card,code component,"Placeholder for ""Testimonial card"" (https://framerusercontent.com/modules/Ep3jJM3DN0VjmBinBVpQ/sFAIQ3pPqtK5ctMapbRZ/m4DIpgMCv.js); rebuild it in code"
+Home,FAQ Item,component instance,Uses FaqItem as designed; this instance's own property values and variant aren't applied
+Home,FAQ Item,component instance,Uses FaqItem as designed; this instance's own property values and variant aren't applied
+Home,FAQ Item,component instance,Uses FaqItem as designed; this instance's own property values and variant aren't applied
+Home,FAQ Item,component instance,Uses FaqItem as designed; this instance's own property values and variant aren't applied
+Home,FAQ Item,component instance,Uses FaqItem as designed; this instance's own property values and variant aren't applied
+Home,Profile Picture,component instance,Uses ProfilePicture as designed; this instance's own property values and variant aren't applied
+Home,Schedule btn,component instance,Uses PrimaryButton as designed; this instance's own property values and variant aren't applied
+Home,Primary Link,component instance,Uses PrimaryLink as designed; this instance's own property values and variant aren't applied
+Home,Article Card,component instance,Uses ArticleCard as designed; this instance's own property values and variant aren't applied
+Home,Bottom Contact Nav,component instance,Uses BottomContactNav as designed; this instance's own property values and variant aren't applied
+Item detail,Lenis Smooth Scroll,code component,"Placeholder for ""Lenis"" (https://framerusercontent.com/modules/bSeEZJm22jsjERCOGQvq/RMCDKo9dB6hm9bZaSn16/Lenis.js); rebuild it in code"
+Item detail,Your Details,component instance,Uses YourDetails as designed; this instance's own property values and variant aren't applied
+Item detail,Line Item 1,component instance,Uses LineItem as designed; this instance's own property values and variant aren't applied
+Item detail,Line Item 2,component instance,Uses LineItem as designed; this instance's own property values and variant aren't applied
+Item detail,Line Item 3,component instance,Uses LineItem as designed; this instance's own property values and variant aren't applied
+Item detail,Line Item 4,component instance,Uses LineItem as designed; this instance's own property values and variant aren't applied
+Item detail,Line Item 5,component instance,Uses LineItem as designed; this instance's own property values and variant aren't applied
+Item detail,Line Item 6,component instance,Uses LineItem as designed; this instance's own property values and variant aren't applied
+Item detail,Line Item 7,component instance,Uses LineItem as designed; this instance's own property values and variant aren't applied
+Item detail,Line Item 8,component instance,Uses LineItem as designed; this instance's own property values and variant aren't applied
+Item detail,Subtotal,code component,"Placeholder for ""FormattedNumberText"" (https://framer.com/m/Formatted-Number-nb90.js@RVKdFY2CyJAxZbspSHx5); rebuild it in code"
+Item detail,Vattotal,code component,"Placeholder for ""FormattedNumberText"" (https://framer.com/m/Formatted-Number-nb90.js@RVKdFY2CyJAxZbspSHx5); rebuild it in code"
+Item detail,Vattotal,code component,"Placeholder for ""FormattedNumberText"" (https://framer.com/m/Formatted-Number-nb90.js@RVKdFY2CyJAxZbspSHx5); rebuild it in code"
+Item detail,Grandtotal,code component,"Placeholder for ""FormattedNumberText"" (https://framer.com/m/Formatted-Number-nb90.js@RVKdFY2CyJAxZbspSHx5); rebuild it in code"
+Item detail,Schedule btn,component instance,Uses PrimaryButton as designed; this instance's own property values and variant aren't applied
+404,Lenis Smooth Scroll,code component,"Placeholder for ""Lenis"" (https://framerusercontent.com/modules/bSeEZJm22jsjERCOGQvq/RMCDKo9dB6hm9bZaSn16/Lenis.js); rebuild it in code"
+404,Back Home,component instance,Uses PrimaryButton as designed; this instance's own property values and variant aren't applied

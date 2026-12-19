@@ -1,0 +1,104 @@
+/* Page: 404 (/404) */
+.404 {
+  display: flex;
+  position: relative;
+  width: 100%;
+  height: auto;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 0px;
+  padding: 0px;
+  overflow: hidden;
+  background-color: var(--colors-white);
+}
+.404__lenis-smooth-scroll {
+  display: block;
+  position: absolute;
+  top: 0px;
+  left: 50%;
+  width: fit-content;
+  height: auto;
+  transform: translateX(-50%);
+}
+.404__hero {
+  display: flex;
+  position: absolute;
+  left: 50%;
+  top: 8%;
+  width: 100%;
+  height: auto;
+  max-width: 1080px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  padding: 144px 44px 128px 44px;
+  overflow: hidden;
+  transform: translateX(-50%) translateY(-50%);
+}
+.404__404 {
+  display: block;
+  position: absolute;
+  left: 50%;
+  top: 62%;
+  width: 100%;
+  height: auto;
+  z-index: 1;
+  overflow: visible;
+  transform: translateX(-50%) translateY(-50%);
+  font-family: "Switzer", sans-serif;
+  font-weight: 600;
+}
+.404__h2-description {
+  display: flex;
+  position: absolute;
+  left: 50%;
+  top: 23%;
+  width: 100%;
+  height: auto;
+  max-width: 1080px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  padding: 0px;
+  z-index: 1;
+  overflow: visible;
+  transform: translateX(-50%) translateY(-50%);
+}
+.404__oops-wrong-turn {
+  display: block;
+  position: absolute;
+  left: 50%;
+  top: 85%;
+  width: 100%;
+  height: auto;
+  transform: translateX(-50%) translateY(-50%);
+}
+.404__the-page-you-are-looking-for {
+  display: block;
+  position: absolute;
+  left: 50%;
+  top: 97%;
+  width: 100%;
+  height: auto;
+  max-width: 480px;
+  transform: translateX(-50%) translateY(-50%);
+}
+.404__back-home {
+  display: block;
+  position: absolute;
+  left: 50%;
+  top: 15%;
+  width: fit-content;
+  height: auto;
+  transform: translateX(-50%) translateY(-50%);
+}
+
+/* Phone */
+@media (max-width: 767px) {
+  .404__hero {
+    padding: 128px 22px 48px 22px;
+  }
+}

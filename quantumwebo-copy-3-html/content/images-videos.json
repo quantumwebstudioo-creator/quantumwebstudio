@@ -1,0 +1,143 @@
+{
+  "collection": "Images / videos",
+  "fields": [
+    {
+      "name": "Title",
+      "type": "string"
+    },
+    {
+      "name": "",
+      "type": "divider"
+    },
+    {
+      "name": "Image",
+      "type": "image"
+    },
+    {
+      "name": "Image 2",
+      "type": "image"
+    },
+    {
+      "name": "Video",
+      "type": "divider"
+    },
+    {
+      "name": "Video",
+      "type": "file"
+    },
+    {
+      "name": "Video Poster",
+      "type": "image"
+    },
+    {
+      "name": "",
+      "type": "divider"
+    },
+    {
+      "name": "Optional Description",
+      "type": "formattedText"
+    }
+  ],
+  "items": [
+    {
+      "slug": "16-9-image",
+      "draft": true,
+      "Title": "16:9 Image",
+      "Image": {
+        "src": "https://framerusercontent.com/images/nW5wCB0JHEdnkOuSazwsBQJSAY.jpg",
+        "alt": ""
+      },
+      "Image 2": null,
+      "Video": null,
+      "Video Poster": null,
+      "Optional Description": "<h2>For example this image is using a 16:9 ratio.</h2><p>Widescreen formats are perfect for showcasing device mockups, web designs, and panoramic visuals. The 16:9 ratio provides a cinematic feel that works exceptionally well for digital interfaces and presentation-style content.</p>"
+    },
+    {
+      "slug": "3-2-image",
+      "draft": true,
+      "Title": "3:2 Image",
+      "Image": {
+        "src": "https://framerusercontent.com/images/sDBq9hXRiYLVeDPgzA8Rq7IrQwo.jpg",
+        "alt": ""
+      },
+      "Image 2": null,
+      "Video": null,
+      "Video Poster": null,
+      "Optional Description": "<h2>You can select ratios for your images.</h2><p>Choose from various aspect ratios to present your work in the most flattering format. This flexible system allows you to optimize each image display based on content type - whether you need widescreen presentations for landscapes or square formats for logos.</p>"
+    },
+    {
+      "slug": "4-3-image",
+      "draft": true,
+      "Title": "4:3 Image",
+      "Image": {
+        "src": "https://framerusercontent.com/images/4HrX0q1Fpffv5E3g8jgiDpmPBeE.jpg",
+        "alt": ""
+      },
+      "Image 2": null,
+      "Video": null,
+      "Video Poster": null,
+      "Optional Description": "<h2>And this one is using a 4:3 ratio.</h2><p>The classic 4:3 ratio offers a balanced frame for product photography, print work, and traditional layouts. This proportion provides more vertical space, making it ideal for packaging designs, book covers, and print materials.</p>"
+    },
+    {
+      "slug": "9-16-images",
+      "draft": true,
+      "Title": "9:16 Images",
+      "Image": {
+        "src": "https://framerusercontent.com/images/Tt7GzMEZXQZLhPP7MwFB07n3Y.jpg",
+        "alt": ""
+      },
+      "Image 2": {
+        "src": "https://framerusercontent.com/images/KOlWmDp354JNGyCGVKNemWnRo.jpg",
+        "alt": ""
+      },
+      "Video": null,
+      "Video Poster": null,
+      "Optional Description": "<h2>You can even add a second image.</h2><p>Create powerful visual comparisons by placing images side by side. This feature is perfect for before/after demonstrations, showing variations of a design, or presenting multiple views of physical products. Paired images tell a more complete story of your creative process.</p>"
+    },
+    {
+      "slug": "1-2-image",
+      "draft": true,
+      "Title": "1:2 Image",
+      "Image": {
+        "src": "https://framerusercontent.com/images/0JIItubejQwwNOPTxHRmkJhZVrw.jpg",
+        "alt": ""
+      },
+      "Image 2": {
+        "src": "https://framerusercontent.com/images/NodPU6HBc9dy7upxScawWo2ZpoA.jpg",
+        "alt": ""
+      },
+      "Video": null,
+      "Video Poster": null,
+      "Optional Description": "<h2>Add optional descriptions to explain your work.</h2><p>Enhance your project showcases with tailored descriptions that provide context and highlight key aspects of your process. These optional text blocks let you emphasize specific features, explain challenges you overcame, or detail the results achieved for the client.</p>"
+    },
+    {
+      "slug": "2-1-image",
+      "draft": true,
+      "Title": "2:1 Image",
+      "Image": {
+        "src": "https://framerusercontent.com/images/KF7Mf7OC4ZFkEosSI1HKfb1Di2c.jpg",
+        "alt": ""
+      },
+      "Image 2": null,
+      "Video": null,
+      "Video Poster": null,
+      "Optional Description": "<h2>Which allows your project pages to be highly adaptable.</h2><p>Unlike traditional templates with rigid image slots, this system gives you complete freedom to present unlimited project images without modifying the template structure. Your portfolio adapts to your content rather than forcing your work to fit predetermined formats, ensuring your projects look professional across all devices.</p>"
+    },
+    {
+      "slug": "1-1-images",
+      "draft": true,
+      "Title": "1:1 images",
+      "Image": {
+        "src": "https://framerusercontent.com/images/ikyRqAbwV0dEUSFERtSPjw5SqE.jpg",
+        "alt": ""
+      },
+      "Image 2": {
+        "src": "https://framerusercontent.com/images/mTD1mnYx1ngk9g2G6ogAvF0913A.jpg",
+        "alt": ""
+      },
+      "Video": null,
+      "Video Poster": null,
+      "Optional Description": "<h2>Project images are handled through multi-reference.</h2><p>This flexible image system allows you to showcase your work in its best light on project pages. Multi-reference lets you upload images to your CMS and select the ideal ratio for each specific context, add custom descriptions, and create side-by-side image comparisons - all while maintaining visual consistency throughout your portfolio.</p>"
+    }
+  ]
+}
